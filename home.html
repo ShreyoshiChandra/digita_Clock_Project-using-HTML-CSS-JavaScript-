@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Clock</title>
+<style>
+    body {
+        background-color:blueviolet;
+        color: rgb(123, 0, 255);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: monospace;
+    }
+    .clock {
+        color:aqua;
+        font-size: 5rem;
+        padding: 20px 40px;
+        border: 3px solid #0ff;
+        border-radius: 15px;
+        box-shadow: 0 0 20px red;
+    }
+</style>
+</head>
+<body>
+
+<div class="clock" id="clock">
+    <span id="hrs">00</span>
+    <span>:</span>
+    <span id="min">00</span>
+    <span>:</span>
+    <span id="sec">00</span>
+</div>
+
+<script>
+
+ let hrs = document.getElementById("hrs");
+ let min = document.getElementById("min");
+ let sec = document.getElementById("sec");
+
+ setInterval(() =>{
+     let currentTime = new Date();
+
+     hrs.innerHTML = currentTime.getHours();
+     min.innerHTML = currentTime.getMinutes();
+     sec.innerHTML = currentTime.getSeconds();
+ },1000)  
+
+
+</script>
+</body>
+</html>
